@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T04:36:40.447Z",
+  "generatedAt": "2026-11-28T22:44:10.435Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgQVYBljJao",
       "sourcePostId": "18204267991383955",
       "sourcePriority": 155,
-      "relatedPostCount": 26,
+      "relatedPostCount": 27,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,48 +21,48 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgqvybljjao.html",
-      "postCount": 26,
+      "postCount": 27,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgQVYBljJao"
     },
     {
-      "username": "kiruhino",
+      "username": "electrobot_paris",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/kiruhino-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/electrobot_paris-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "kiruhino",
+      "discoveryAuthor": "electrobot_paris",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "ai_by_bohdan",
+      "username": "kk_mindset",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/ai_by_bohdan-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "ai_by_bohdan",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/kk_mindset-threads-rendered.html",
+      "postCount": 5,
+      "discoveryAuthor": "kk_mindset",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "promptslove",
+      "username": "tstzjon",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/promptslove-threads-rendered.html",
-      "postCount": 10,
-      "discoveryAuthor": "promptslove",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/tstzjon-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "tstzjon",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "nextammy",
+      "username": "unfityogi",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/nextammy-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/unfityogi-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "nextammy",
+      "discoveryAuthor": "unfityogi",
       "discoveredVia": "claudeai"
     }
   ],
