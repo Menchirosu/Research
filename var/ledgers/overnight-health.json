@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T03:33:23.722Z",
+  "updatedAt": "2026-11-29T23:02:40.383Z",
   "lastStatus": "degraded",
   "consecutiveByStage": {
     "config": 0,
     "state": 0,
-    "scan": 47,
-    "discovery": 579,
+    "scan": 48,
+    "discovery": 580,
     "ranking": 0,
-    "draft": 6,
+    "draft": 0,
     "publish": 0,
     "persist": 0
   }

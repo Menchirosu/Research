@@ -1,50 +1,8 @@
 {
-  "generatedAt": "2026-11-29T03:33:23.718Z",
+  "generatedAt": "2026-11-29T23:02:40.382Z",
   "mode": "threads-discovered-queue",
-  "sourceAccounts": [
-    "claudeai"
-  ],
-  "roots": [
-    {
-      "author": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DgQVYBljJao",
-      "sourcePostId": "18204267991383955",
-      "sourcePriority": 155,
-      "relatedPostCount": 27,
-      "queuedCount": 0,
-      "rootResolved": true
-    }
-  ],
-  "diagnostics": [
-    {
-      "url": "https://www.threads.com/@claudeai/post/DgQVYBljJao",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgqvybljjao.html",
-      "postCount": 27,
-      "sourceAuthor": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DgQVYBljJao"
-    },
-    {
-      "username": "electrobot_paris",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/electrobot_paris-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "electrobot_paris",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "unfityogi",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/unfityogi-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "unfityogi",
-      "discoveredVia": "claudeai"
-    }
-  ],
+  "sourceAccounts": [],
+  "roots": [],
+  "diagnostics": [],
   "posts": []
 }
