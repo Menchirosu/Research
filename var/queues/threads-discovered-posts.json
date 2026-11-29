@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:59:35.914Z",
+  "generatedAt": "2026-11-29T03:33:23.718Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -36,16 +36,6 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "solutionist.co.in",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/solutionist.co.in-threads-rendered.html",
-      "postCount": 7,
-      "discoveryAuthor": "solutionist.co.in",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "unfityogi",
       "tab": "threads",
       "status": "ok",
@@ -53,16 +43,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/unfityogi-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "unfityogi",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "tstzjon",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/tstzjon-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "tstzjon",
       "discoveredVia": "claudeai"
     }
   ],
