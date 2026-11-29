@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:44:10.435Z",
+  "generatedAt": "2026-11-29T00:59:35.914Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -36,23 +36,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "kk_mindset",
+      "username": "solutionist.co.in",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/kk_mindset-threads-rendered.html",
-      "postCount": 5,
-      "discoveryAuthor": "kk_mindset",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "tstzjon",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/tstzjon-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "tstzjon",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/solutionist.co.in-threads-rendered.html",
+      "postCount": 7,
+      "discoveryAuthor": "solutionist.co.in",
       "discoveredVia": "claudeai"
     },
     {
@@ -63,6 +53,16 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/unfityogi-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "unfityogi",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "tstzjon",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/tstzjon-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "tstzjon",
       "discoveredVia": "claudeai"
     }
   ],
