@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:10:48.600Z",
+  "generatedAt": "2026-12-01T11:34:42.288Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze",
       "sourcePostId": "18039265070851226",
       "sourcePriority": 155,
-      "relatedPostCount": 29,
+      "relatedPostCount": 27,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,9 +21,19 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgxtki8kuze.html",
-      "postCount": 29,
+      "postCount": 27,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze"
+    },
+    {
+      "username": "nlimiton",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nlimiton-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "nlimiton",
+      "discoveredVia": "claudeai"
     },
     {
       "username": "no.content.204",
@@ -36,13 +46,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "screwfix",
+      "username": "anna.yar.way",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/screwfix-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/anna.yar.way-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "screwfix",
+      "discoveryAuthor": "anna.yar.way",
       "discoveredVia": "claudeai"
     },
     {
@@ -53,16 +63,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/agents.farm-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "agents.farm",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "nlimiton",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/nlimiton-threads-rendered.html",
-      "postCount": 0,
-      "discoveryAuthor": "nlimiton",
       "discoveredVia": "claudeai"
     }
   ],
