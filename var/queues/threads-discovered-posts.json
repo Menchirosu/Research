@@ -1,8 +1,70 @@
 {
-  "generatedAt": "2026-11-30T04:00:19.404Z",
+  "generatedAt": "2026-12-01T07:35:52.900Z",
   "mode": "threads-discovered-queue",
-  "sourceAccounts": [],
-  "roots": [],
-  "diagnostics": [],
+  "sourceAccounts": [
+    "claudeai"
+  ],
+  "roots": [
+    {
+      "author": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze",
+      "sourcePostId": "18039265070851226",
+      "sourcePriority": 155,
+      "relatedPostCount": 29,
+      "queuedCount": 0,
+      "rootResolved": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "url": "https://www.threads.com/@claudeai/post/DgXtKi8kuze",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgxtki8kuze.html",
+      "postCount": 29,
+      "sourceAuthor": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze"
+    },
+    {
+      "username": "no.content.204",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/no.content.204-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "no.content.204",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "nlimiton",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nlimiton-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "nlimiton",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "agents.farm",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/agents.farm-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "agents.farm",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "builderclub._",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/builderclub._-threads-rendered.html",
+      "postCount": 7,
+      "discoveryAuthor": "builderclub._",
+      "discoveredVia": "claudeai"
+    }
+  ],
   "posts": []
 }
