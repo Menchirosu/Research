@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:35:52.900Z",
+  "generatedAt": "2026-12-01T09:10:48.600Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -36,13 +36,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "nlimiton",
+      "username": "screwfix",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/nlimiton-threads-rendered.html",
-      "postCount": 0,
-      "discoveryAuthor": "nlimiton",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/screwfix-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "screwfix",
       "discoveredVia": "claudeai"
     },
     {
@@ -56,13 +56,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "builderclub._",
+      "username": "nlimiton",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/builderclub._-threads-rendered.html",
-      "postCount": 7,
-      "discoveryAuthor": "builderclub._",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nlimiton-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "nlimiton",
       "discoveredVia": "claudeai"
     }
   ],
