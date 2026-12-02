@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-02T14:23:18.677Z",
+  "generatedAt": "2026-12-02T15:53:35.703Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
-    "claudeai"
+    "claudeai",
+    "openai"
   ],
   "roots": [
     {
@@ -10,16 +11,16 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgamcdxoKyM",
       "sourcePostId": "18653746351045976",
       "sourcePriority": 155,
-      "relatedPostCount": 30,
+      "relatedPostCount": 32,
       "queuedCount": 0,
       "rootResolved": true
     },
     {
-      "author": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze",
-      "sourcePostId": "18039265070851226",
+      "author": "openai",
+      "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm",
+      "sourcePostId": "18126594811941387",
       "sourcePriority": 155,
-      "relatedPostCount": 24,
+      "relatedPostCount": 22,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -30,18 +31,18 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgamcdxokym.html",
-      "postCount": 30,
+      "postCount": 32,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgamcdxoKyM"
     },
     {
-      "url": "https://www.threads.com/@claudeai/post/DgXtKi8kuze",
+      "url": "https://www.threads.com/@openai/post/DgcyuplEknm",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgxtki8kuze.html",
-      "postCount": 24,
-      "sourceAuthor": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DgXtKi8kuze"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgcyupleknm.html",
+      "postCount": 22,
+      "sourceAuthor": "openai",
+      "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm"
     },
     {
       "username": "nlimiton",
@@ -64,13 +65,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "real.tor.kovsky",
+      "username": "screwfix",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/real.tor.kovsky-threads-rendered.html",
-      "postCount": 6,
-      "discoveryAuthor": "real.tor.kovsky",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/screwfix-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "screwfix",
       "discoveredVia": "claudeai"
     },
     {
