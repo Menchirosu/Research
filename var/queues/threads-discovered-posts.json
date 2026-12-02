@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:53:35.703Z",
+  "generatedAt": "2026-12-02T18:03:07.122Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -20,7 +20,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm",
       "sourcePostId": "18126594811941387",
       "sourcePriority": 155,
-      "relatedPostCount": 22,
+      "relatedPostCount": 25,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgcyupleknm.html",
-      "postCount": 22,
+      "postCount": 25,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm"
     },
@@ -65,16 +65,6 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "screwfix",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/screwfix-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "screwfix",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "ondrejtucny",
       "tab": "threads",
       "status": "ok",
@@ -82,6 +72,16 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/ondrejtucny-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "ondrejtucny",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "iadegravata",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/iadegravata-threads-rendered.html",
+      "postCount": 6,
+      "discoveryAuthor": "iadegravata",
       "discoveredVia": "claudeai"
     }
   ],
