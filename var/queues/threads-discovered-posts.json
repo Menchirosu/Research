@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:23:12.231Z",
+  "generatedAt": "2026-12-03T22:01:18.801Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -78,7 +78,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/promptslove-threads-rendered.html",
-      "postCount": 15,
+      "postCount": 13,
       "discoveryAuthor": "promptslove",
       "discoveredVia": "claudeai"
     },
