@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:42:43.259Z",
+  "generatedAt": "2026-12-03T20:23:12.231Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dgfo1FXkUlO",
       "sourcePostId": "18084681641443198",
       "sourcePriority": 155,
-      "relatedPostCount": 6,
+      "relatedPostCount": 9,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -29,7 +29,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm",
       "sourcePostId": "18126594811941387",
       "sourcePriority": 155,
-      "relatedPostCount": 27,
+      "relatedPostCount": 26,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgfo1fxkulo.html",
-      "postCount": 6,
+      "postCount": 9,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dgfo1FXkUlO"
     },
@@ -58,18 +58,18 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgcyupleknm.html",
-      "postCount": 27,
+      "postCount": 26,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm"
     },
     {
-      "username": "kravets.art",
+      "username": "juliausaprofit",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/kravets.art-threads-rendered.html",
-      "postCount": 7,
-      "discoveryAuthor": "kravets.art",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/juliausaprofit-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "juliausaprofit",
       "discoveredVia": "claudeai"
     },
     {
@@ -83,6 +83,16 @@
       "discoveredVia": "claudeai"
     },
     {
+      "username": "kravets.art",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/kravets.art-threads-rendered.html",
+      "postCount": 7,
+      "discoveryAuthor": "kravets.art",
+      "discoveredVia": "claudeai"
+    },
+    {
       "username": "izzamy_wedding",
       "tab": "threads",
       "status": "ok",
@@ -91,16 +101,6 @@
       "postCount": 5,
       "discoveryAuthor": "izzamy_wedding",
       "discoveredVia": "claudeai"
-    },
-    {
-      "username": "tom.patrone214",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/tom.patrone214-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "tom.patrone214",
-      "discoveredVia": "openai"
     }
   ],
   "posts": []
