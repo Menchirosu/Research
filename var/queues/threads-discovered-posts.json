@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:01:18.801Z",
+  "generatedAt": "2026-12-04T11:28:36.891Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dgfo1FXkUlO",
       "sourcePostId": "18084681641443198",
       "sourcePriority": 155,
-      "relatedPostCount": 9,
+      "relatedPostCount": 5,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgfciO4ksgM",
       "sourcePostId": "18144936502626654",
       "sourcePriority": 155,
-      "relatedPostCount": 9,
+      "relatedPostCount": 10,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -29,7 +29,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm",
       "sourcePostId": "18126594811941387",
       "sourcePriority": 155,
-      "relatedPostCount": 26,
+      "relatedPostCount": 28,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgfo1fxkulo.html",
-      "postCount": 9,
+      "postCount": 5,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dgfo1FXkUlO"
     },
@@ -49,7 +49,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgfcio4ksgm.html",
-      "postCount": 9,
+      "postCount": 10,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgfciO4ksgM"
     },
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgcyupleknm.html",
-      "postCount": 26,
+      "postCount": 28,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DgcyuplEknm"
     },
@@ -93,13 +93,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "izzamy_wedding",
+      "username": "alicken",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/izzamy_wedding-threads-rendered.html",
-      "postCount": 5,
-      "discoveryAuthor": "izzamy_wedding",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/alicken-threads-rendered.html",
+      "postCount": 12,
+      "discoveryAuthor": "alicken",
       "discoveredVia": "claudeai"
     }
   ],
