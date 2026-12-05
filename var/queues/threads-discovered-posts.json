@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:11:14.410Z",
+  "generatedAt": "2026-12-05T04:08:43.138Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgiII0_IGPj",
       "sourcePostId": "18211323466371056",
       "sourcePriority": 155,
-      "relatedPostCount": 17,
+      "relatedPostCount": 18,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -30,7 +30,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgiii0_igpj.html",
-      "postCount": 17,
+      "postCount": 18,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgiII0_IGPj"
     },
@@ -44,13 +44,13 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dgfo1FXkUlO"
     },
     {
-      "username": "adelina_0052",
+      "username": "pen_meets_purpose",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/adelina_0052-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/pen_meets_purpose-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "adelina_0052",
+      "discoveryAuthor": "pen_meets_purpose",
       "discoveredVia": "claudeai"
     },
     {
@@ -64,6 +64,16 @@
       "discoveredVia": "claudeai"
     },
     {
+      "username": "daniel_rondon1",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/daniel_rondon1-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "daniel_rondon1",
+      "discoveredVia": "claudeai"
+    },
+    {
       "username": "toolsgavel",
       "tab": "threads",
       "status": "ok",
@@ -71,16 +81,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/toolsgavel-threads-rendered.html",
       "postCount": 5,
       "discoveryAuthor": "toolsgavel",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "yanushfeshter",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/yanushfeshter-threads-rendered.html",
-      "postCount": 10,
-      "discoveryAuthor": "yanushfeshter",
       "discoveredVia": "claudeai"
     }
   ],
