@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:40:13.651Z",
+  "generatedAt": "2026-12-07T04:06:13.267Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "openai"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DgkdnBIkVRQ",
       "sourcePostId": "18100420034141852",
       "sourcePriority": 155,
-      "relatedPostCount": 16,
+      "relatedPostCount": 17,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,7 +21,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgkdnbikvrq.html",
-      "postCount": 16,
+      "postCount": 17,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DgkdnBIkVRQ"
     },
@@ -33,6 +33,16 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/botpool.ai-threads-rendered.html",
       "postCount": 7,
       "discoveryAuthor": "botpool.ai",
+      "discoveredVia": "openai"
+    },
+    {
+      "username": "sunupnews",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/sunupnews-threads-rendered.html",
+      "postCount": 14,
+      "discoveryAuthor": "sunupnews",
       "discoveredVia": "openai"
     },
     {
