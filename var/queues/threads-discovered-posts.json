@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:11:39.819Z",
+  "generatedAt": "2026-12-07T01:40:13.651Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "openai"
@@ -31,7 +31,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/botpool.ai-threads-rendered.html",
-      "postCount": 27,
+      "postCount": 7,
       "discoveryAuthor": "botpool.ai",
       "discoveredVia": "openai"
     },
