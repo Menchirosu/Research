@@ -1,39 +1,66 @@
 {
-  "generatedAt": "2026-12-07T04:06:13.267Z",
+  "generatedAt": "2026-12-08T05:36:33.681Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
-    "openai"
+    "claudeai",
+    "github"
   ],
   "roots": [
     {
-      "author": "openai",
-      "sourceUrl": "https://www.threads.com/@openai/post/DgkdnBIkVRQ",
-      "sourcePostId": "18100420034141852",
+      "author": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgqDlfxIAA5",
+      "sourcePostId": "18147068245609222",
       "sourcePriority": 155,
-      "relatedPostCount": 17,
+      "relatedPostCount": 13,
+      "queuedCount": 0,
+      "rootResolved": true
+    },
+    {
+      "author": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgpzlPKICOq",
+      "sourcePostId": "17996628189115559",
+      "sourcePriority": 155,
+      "relatedPostCount": 30,
+      "queuedCount": 0,
+      "rootResolved": true
+    },
+    {
+      "author": "github",
+      "sourceUrl": "https://www.threads.com/@github/post/Dgp9C0xH7iZ",
+      "sourcePostId": "18125459584983202",
+      "sourcePriority": 125,
+      "relatedPostCount": 8,
       "queuedCount": 0,
       "rootResolved": true
     }
   ],
   "diagnostics": [
     {
-      "url": "https://www.threads.com/@openai/post/DgkdnBIkVRQ",
+      "url": "https://www.threads.com/@claudeai/post/DgqDlfxIAA5",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dgkdnbikvrq.html",
-      "postCount": 17,
-      "sourceAuthor": "openai",
-      "sourceUrl": "https://www.threads.com/@openai/post/DgkdnBIkVRQ"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgqdlfxiaa5.html",
+      "postCount": 13,
+      "sourceAuthor": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgqDlfxIAA5"
     },
     {
-      "username": "botpool.ai",
-      "tab": "threads",
+      "url": "https://www.threads.com/@claudeai/post/DgpzlPKICOq",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/botpool.ai-threads-rendered.html",
-      "postCount": 7,
-      "discoveryAuthor": "botpool.ai",
-      "discoveredVia": "openai"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgpzlpkicoq.html",
+      "postCount": 30,
+      "sourceAuthor": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DgpzlPKICOq"
+    },
+    {
+      "url": "https://www.threads.com/@github/post/Dgp9C0xH7iZ",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dgp9c0xh7iz.html",
+      "postCount": 8,
+      "sourceAuthor": "github",
+      "sourceUrl": "https://www.threads.com/@github/post/Dgp9C0xH7iZ"
     },
     {
       "username": "sunupnews",
@@ -41,29 +68,39 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/sunupnews-threads-rendered.html",
-      "postCount": 14,
+      "postCount": 16,
       "discoveryAuthor": "sunupnews",
-      "discoveredVia": "openai"
+      "discoveredVia": "claudeai"
     },
     {
-      "username": "ai.in.english",
+      "username": "alicken",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/ai.in.english-threads-rendered.html",
-      "postCount": 0,
-      "discoveryAuthor": "ai.in.english",
-      "discoveredVia": "openai"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/alicken-threads-rendered.html",
+      "postCount": 10,
+      "discoveryAuthor": "alicken",
+      "discoveredVia": "claudeai"
     },
     {
-      "username": "shen_yao_888pi",
+      "username": "nextammy",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/shen_yao_888pi-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nextammy-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "shen_yao_888pi",
-      "discoveredVia": "openai"
+      "discoveryAuthor": "nextammy",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "doc.aluminium",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/doc.aluminium-threads-rendered.html",
+      "postCount": 12,
+      "discoveryAuthor": "doc.aluminium",
+      "discoveredVia": "claudeai"
     }
   ],
   "posts": []
