@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:26:27.030Z",
+  "generatedAt": "2026-12-09T04:29:56.444Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgsWYFCIPos",
       "sourcePostId": "17896634937453511",
       "sourcePriority": 155,
-      "relatedPostCount": 8,
+      "relatedPostCount": 19,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -49,7 +49,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dgswyfcipos.html",
-      "postCount": 8,
+      "postCount": 19,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DgsWYFCIPos"
     },
@@ -81,16 +81,6 @@
       "sourceUrl": "https://www.threads.com/@github/post/DgtPVBpgMUl"
     },
     {
-      "username": "jim_higgins_",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/jim_higgins_-threads-rendered.html",
-      "postCount": 11,
-      "discoveryAuthor": "jim_higgins_",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "nextammy",
       "tab": "threads",
       "status": "ok",
@@ -101,16 +91,6 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "no.content.204",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/no.content.204-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "no.content.204",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "skallekss",
       "tab": "threads",
       "status": "ok",
@@ -118,6 +98,26 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/skallekss-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "skallekss",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "jim_higgins_",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/jim_higgins_-threads-rendered.html",
+      "postCount": 14,
+      "discoveryAuthor": "jim_higgins_",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "no.content.204",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/no.content.204-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "no.content.204",
       "discoveredVia": "claudeai"
     }
   ],
