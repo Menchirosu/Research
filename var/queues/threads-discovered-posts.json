@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:42:41.007Z",
+  "generatedAt": "2026-12-10T08:40:53.902Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -29,7 +29,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dgv4PLHlc4s",
       "sourcePostId": "18103183253108756",
       "sourcePriority": 125,
-      "relatedPostCount": 9,
+      "relatedPostCount": 11,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -58,18 +58,18 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dgv4plhlc4s.html",
-      "postCount": 9,
+      "postCount": 11,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/Dgv4PLHlc4s"
     },
     {
-      "username": "mcrt49n",
+      "username": "alex.worldtraveler",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/mcrt49n-threads-rendered.html",
-      "postCount": 5,
-      "discoveryAuthor": "mcrt49n",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/alex.worldtraveler-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "alex.worldtraveler",
       "discoveredVia": "claudeai"
     },
     {
@@ -83,23 +83,23 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "alex.worldtraveler",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/alex.worldtraveler-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "alex.worldtraveler",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "shenjianhon",
       "tab": "threads",
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/shenjianhon-threads-rendered.html",
-      "postCount": 3,
+      "postCount": 4,
       "discoveryAuthor": "shenjianhon",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "sergio_del_mare",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/sergio_del_mare-threads-rendered.html",
+      "postCount": 5,
+      "discoveryAuthor": "sergio_del_mare",
       "discoveredVia": "claudeai"
     }
   ],
