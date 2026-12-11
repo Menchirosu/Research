@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:25:59.407Z",
+  "generatedAt": "2026-12-11T09:56:51.584Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -63,16 +63,6 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dgv4PLHlc4s"
     },
     {
-      "username": "blackwithnochaser",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/blackwithnochaser-threads-rendered.html",
-      "postCount": 6,
-      "discoveryAuthor": "blackwithnochaser",
-      "discoveredVia": "claudeai"
-    },
-    {
       "username": "freddymac0072",
       "tab": "threads",
       "status": "ok",
@@ -83,14 +73,14 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "saadurrehman.1",
+      "username": "blackwithnochaser",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/saadurrehman.1-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "saadurrehman.1",
-      "discoveredVia": "github"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/blackwithnochaser-threads-rendered.html",
+      "postCount": 6,
+      "discoveryAuthor": "blackwithnochaser",
+      "discoveredVia": "claudeai"
     }
   ],
   "posts": []
