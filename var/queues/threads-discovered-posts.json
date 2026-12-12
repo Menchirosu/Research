@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:40:50.550Z",
+  "generatedAt": "2026-12-12T16:23:41.327Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -29,7 +29,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dg1ETEokScD",
       "sourcePostId": "18079823075769832",
       "sourcePriority": 125,
-      "relatedPostCount": 12,
+      "relatedPostCount": 18,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -58,48 +58,48 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dg1eteokscd.html",
-      "postCount": 12,
+      "postCount": 18,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/Dg1ETEokScD"
     },
     {
-      "username": "love_ballada",
+      "username": "mastriza",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/love_ballada-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "love_ballada",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/mastriza-threads-rendered.html",
+      "postCount": 3,
+      "discoveryAuthor": "mastriza",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "rick.ai.notes",
+      "username": "hebertbatista",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/rick.ai.notes-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/hebertbatista-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "rick.ai.notes",
+      "discoveryAuthor": "hebertbatista",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "programadorzao",
+      "username": "kadzin",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/programadorzao-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "programadorzao",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/kadzin-threads-rendered.html",
+      "postCount": 5,
+      "discoveryAuthor": "kadzin",
       "discoveredVia": "claudeai"
     },
     {
-      "username": "abnissouab",
+      "username": "akshitgarg899",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/abnissouab-threads-rendered.html",
-      "postCount": 0,
-      "discoveryAuthor": "abnissouab",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/akshitgarg899-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "akshitgarg899",
       "discoveredVia": "claudeai"
     }
   ],
