@@ -1,8 +1,50 @@
 {
-  "generatedAt": "2026-12-14T06:58:53.042Z",
+  "generatedAt": "2026-12-14T08:51:02.041Z",
   "mode": "threads-discovered-queue",
-  "sourceAccounts": [],
-  "roots": [],
-  "diagnostics": [],
+  "sourceAccounts": [
+    "github"
+  ],
+  "roots": [
+    {
+      "author": "github",
+      "sourceUrl": "https://www.threads.com/@github/post/Dg6a3YiFR1S",
+      "sourcePostId": "18111556409525830",
+      "sourcePriority": 125,
+      "relatedPostCount": 8,
+      "queuedCount": 0,
+      "rootResolved": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "url": "https://www.threads.com/@github/post/Dg6a3YiFR1S",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dg6a3yifr1s.html",
+      "postCount": 8,
+      "sourceAuthor": "github",
+      "sourceUrl": "https://www.threads.com/@github/post/Dg6a3YiFR1S"
+    },
+    {
+      "username": "asimawdah",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/asimawdah-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "asimawdah",
+      "discoveredVia": "github"
+    },
+    {
+      "username": "andreas.lottes",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/andreas.lottes-threads-rendered.html",
+      "postCount": 5,
+      "discoveryAuthor": "andreas.lottes",
+      "discoveredVia": "github"
+    }
+  ],
   "posts": []
 }
