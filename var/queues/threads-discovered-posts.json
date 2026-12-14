@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:51:02.041Z",
+  "generatedAt": "2026-12-14T10:32:56.980Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "github"
@@ -43,6 +43,16 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/andreas.lottes-threads-rendered.html",
       "postCount": 5,
       "discoveryAuthor": "andreas.lottes",
+      "discoveredVia": "github"
+    },
+    {
+      "username": "dugar_nik",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/dugar_nik-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "dugar_nik",
       "discoveredVia": "github"
     }
   ],
