@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:15:38.162Z",
+  "generatedAt": "2026-12-15T14:53:51.466Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg8APrOEeul",
       "sourcePostId": "18206756803376915",
       "sourcePriority": 155,
-      "relatedPostCount": 32,
+      "relatedPostCount": 33,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dg8aproeeul.html",
-      "postCount": 32,
+      "postCount": 33,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg8APrOEeul"
     },
@@ -88,7 +88,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/jhazepr-threads-rendered.html",
-      "postCount": 4,
+      "postCount": 3,
       "discoveryAuthor": "jhazepr",
       "discoveredVia": "claudeai"
     },
@@ -98,7 +98,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/riseofthemachine-threads-rendered.html",
-      "postCount": 5,
+      "postCount": 4,
       "discoveryAuthor": "riseofthemachine",
       "discoveredVia": "claudeai"
     }
