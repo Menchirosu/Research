@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:57:35.614Z",
+  "generatedAt": "2026-12-16T09:04:13.251Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg8APrOEeul",
       "sourcePostId": "18206756803376915",
       "sourcePriority": 155,
-      "relatedPostCount": 35,
+      "relatedPostCount": 34,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/Dg_xtGxCDiI",
       "sourcePostId": "18420072625090160",
       "sourcePriority": 155,
-      "relatedPostCount": 8,
+      "relatedPostCount": 10,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -59,7 +59,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dg8aproeeul.html",
-      "postCount": 35,
+      "postCount": 34,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg8APrOEeul"
     },
@@ -68,7 +68,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dg_xtgxcdii.html",
-      "postCount": 8,
+      "postCount": 10,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/Dg_xtGxCDiI"
     },
@@ -87,7 +87,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/iamadlx_-threads-rendered.html",
-      "postCount": 6,
+      "postCount": 3,
       "discoveryAuthor": "iamadlx_",
       "discoveredVia": "claudeai"
     },
@@ -99,16 +99,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/jim_higgins_-threads-rendered.html",
       "postCount": 14,
       "discoveryAuthor": "jim_higgins_",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "dailyai.briefing",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/dailyai.briefing-threads-rendered.html",
-      "postCount": 3,
-      "discoveryAuthor": "dailyai.briefing",
       "discoveredVia": "claudeai"
     },
     {
