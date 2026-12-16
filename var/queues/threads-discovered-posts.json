@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:04:13.251Z",
+  "generatedAt": "2026-12-16T10:07:23.230Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -12,7 +12,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg-l3CeGgl2",
       "sourcePostId": "18353446285273845",
       "sourcePriority": 155,
-      "relatedPostCount": 26,
+      "relatedPostCount": 7,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -50,7 +50,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dg-l3ceggl2.html",
-      "postCount": 26,
+      "postCount": 7,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dg-l3CeGgl2"
     },
@@ -87,18 +87,8 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/iamadlx_-threads-rendered.html",
-      "postCount": 3,
+      "postCount": 6,
       "discoveryAuthor": "iamadlx_",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "jim_higgins_",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/jim_higgins_-threads-rendered.html",
-      "postCount": 14,
-      "discoveryAuthor": "jim_higgins_",
       "discoveredVia": "claudeai"
     },
     {
