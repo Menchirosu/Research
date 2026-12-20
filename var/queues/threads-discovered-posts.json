@@ -1,36 +1,26 @@
 {
-  "generatedAt": "2026-12-20T01:44:32.606Z",
+  "generatedAt": "2026-12-20T20:32:15.358Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
-    "openai",
     "github"
   ],
   "roots": [
     {
       "author": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd",
-      "sourcePostId": "18114601226562507",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DhLLPFuABfQ",
+      "sourcePostId": "18108433922638312",
       "sourcePriority": 155,
-      "relatedPostCount": 6,
+      "relatedPostCount": 23,
       "queuedCount": 0,
       "rootResolved": true
     },
     {
       "author": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DhGocc4jST8",
-      "sourcePostId": "18380291932215462",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd",
+      "sourcePostId": "18114601226562507",
       "sourcePriority": 155,
-      "relatedPostCount": 21,
-      "queuedCount": 0,
-      "rootResolved": true
-    },
-    {
-      "author": "openai",
-      "sourceUrl": "https://www.threads.com/@openai/post/DhEpi-RnpTg",
-      "sourcePostId": "18106041791430291",
-      "sourcePriority": 155,
-      "relatedPostCount": 27,
+      "relatedPostCount": 19,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -39,67 +29,38 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhJML0eiroL",
       "sourcePostId": "18401944279163416",
       "sourcePriority": 125,
-      "relatedPostCount": 7,
+      "relatedPostCount": 9,
       "queuedCount": 0,
       "rootResolved": true
     }
   ],
   "diagnostics": [
     {
+      "url": "https://www.threads.com/@claudeai/post/DhLLPFuABfQ",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhllpfuabfq.html",
+      "postCount": 23,
+      "sourceAuthor": "claudeai",
+      "sourceUrl": "https://www.threads.com/@claudeai/post/DhLLPFuABfQ"
+    },
+    {
       "url": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd",
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhjqeeaevyd.html",
-      "postCount": 6,
+      "postCount": 19,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd"
-    },
-    {
-      "url": "https://www.threads.com/@claudeai/post/DhGocc4jST8",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhgocc4jst8.html",
-      "postCount": 21,
-      "sourceAuthor": "claudeai",
-      "sourceUrl": "https://www.threads.com/@claudeai/post/DhGocc4jST8"
-    },
-    {
-      "url": "https://www.threads.com/@openai/post/DhEpi-RnpTg",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dhepi-rnptg.html",
-      "postCount": 27,
-      "sourceAuthor": "openai",
-      "sourceUrl": "https://www.threads.com/@openai/post/DhEpi-RnpTg"
     },
     {
       "url": "https://www.threads.com/@github/post/DhJML0eiroL",
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhjml0eirol.html",
-      "postCount": 7,
+      "postCount": 9,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhJML0eiroL"
-    },
-    {
-      "username": "nooceht",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/nooceht-threads-rendered.html",
-      "postCount": 0,
-      "discoveryAuthor": "nooceht",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "perisaev_g",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/perisaev_g-threads-rendered.html",
-      "postCount": 6,
-      "discoveryAuthor": "perisaev_g",
-      "discoveredVia": "claudeai"
     },
     {
       "username": "jmspdrrt",
@@ -112,14 +73,34 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "railout.ai",
+      "username": "nair_raghav",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/railout.ai-threads-rendered.html",
-      "postCount": 2,
-      "discoveryAuthor": "railout.ai",
-      "discoveredVia": "openai"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nair_raghav-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "nair_raghav",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "julesg206",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/julesg206-threads-rendered.html",
+      "postCount": 1,
+      "discoveryAuthor": "julesg206",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "gabzehhhhhhh",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/gabzehhhhhhh-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "gabzehhhhhhh",
+      "discoveredVia": "claudeai"
     }
   ],
   "posts": []
