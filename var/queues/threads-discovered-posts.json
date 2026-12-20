@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:32:15.358Z",
+  "generatedAt": "2026-12-20T23:00:07.876Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhLLPFuABfQ",
       "sourcePostId": "18108433922638312",
       "sourcePriority": 155,
-      "relatedPostCount": 23,
+      "relatedPostCount": 27,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -20,16 +20,16 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd",
       "sourcePostId": "18114601226562507",
       "sourcePriority": 155,
-      "relatedPostCount": 19,
+      "relatedPostCount": 20,
       "queuedCount": 0,
       "rootResolved": true
     },
     {
       "author": "github",
-      "sourceUrl": "https://www.threads.com/@github/post/DhJML0eiroL",
-      "sourcePostId": "18401944279163416",
+      "sourceUrl": "https://www.threads.com/@github/post/DhL937ZnZuU",
+      "sourcePostId": "17997907830079579",
       "sourcePriority": 125,
-      "relatedPostCount": 9,
+      "relatedPostCount": 2,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhllpfuabfq.html",
-      "postCount": 23,
+      "postCount": 27,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhLLPFuABfQ"
     },
@@ -49,37 +49,27 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhjqeeaevyd.html",
-      "postCount": 19,
+      "postCount": 20,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhJQeeAEVyd"
     },
     {
-      "url": "https://www.threads.com/@github/post/DhJML0eiroL",
+      "url": "https://www.threads.com/@github/post/DhL937ZnZuU",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhjml0eirol.html",
-      "postCount": 9,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhl937znzuu.html",
+      "postCount": 2,
       "sourceAuthor": "github",
-      "sourceUrl": "https://www.threads.com/@github/post/DhJML0eiroL"
+      "sourceUrl": "https://www.threads.com/@github/post/DhL937ZnZuU"
     },
     {
-      "username": "jmspdrrt",
+      "username": "gabzehhhhhhh",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/jmspdrrt-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/gabzehhhhhhh-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "jmspdrrt",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "nair_raghav",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/nair_raghav-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "nair_raghav",
+      "discoveryAuthor": "gabzehhhhhhh",
       "discoveredVia": "claudeai"
     },
     {
@@ -93,13 +83,23 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "gabzehhhhhhh",
+      "username": "nair_raghav",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/gabzehhhhhhh-threads-rendered.html",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nair_raghav-threads-rendered.html",
+      "postCount": 2,
+      "discoveryAuthor": "nair_raghav",
+      "discoveredVia": "claudeai"
+    },
+    {
+      "username": "jmspdrrt",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/jmspdrrt-threads-rendered.html",
       "postCount": 4,
-      "discoveryAuthor": "gabzehhhhhhh",
+      "discoveryAuthor": "jmspdrrt",
       "discoveredVia": "claudeai"
     }
   ],
