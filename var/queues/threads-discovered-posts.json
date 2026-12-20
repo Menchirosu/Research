@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:42:03.423Z",
+  "generatedAt": "2026-12-20T01:44:32.606Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DhEpi-RnpTg",
       "sourcePostId": "18106041791430291",
       "sourcePriority": 155,
-      "relatedPostCount": 24,
+      "relatedPostCount": 27,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -68,7 +68,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dhepi-rnptg.html",
-      "postCount": 24,
+      "postCount": 27,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DhEpi-RnpTg"
     },
@@ -82,6 +82,16 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhJML0eiroL"
     },
     {
+      "username": "nooceht",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/nooceht-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "nooceht",
+      "discoveredVia": "claudeai"
+    },
+    {
       "username": "perisaev_g",
       "tab": "threads",
       "status": "ok",
@@ -89,16 +99,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/perisaev_g-threads-rendered.html",
       "postCount": 6,
       "discoveryAuthor": "perisaev_g",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "benadms_",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/benadms_-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "benadms_",
       "discoveredVia": "claudeai"
     },
     {
@@ -112,14 +112,14 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "abdulrahman_habil",
+      "username": "railout.ai",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/abdulrahman_habil-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "abdulrahman_habil",
-      "discoveredVia": "claudeai"
+      "cachePath": "/home/runner/work/Research/Research/var/cache/railout.ai-threads-rendered.html",
+      "postCount": 2,
+      "discoveryAuthor": "railout.ai",
+      "discoveredVia": "openai"
     }
   ],
   "posts": []
