@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:52:23.250Z",
+  "generatedAt": "2026-12-23T00:06:38.878Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -12,7 +12,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhRAZXJERnz",
       "sourcePostId": "18106371365382836",
       "sourcePriority": 155,
-      "relatedPostCount": 1,
+      "relatedPostCount": 13,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhQl9KXEZfc",
       "sourcePostId": "17897289075454676",
       "sourcePriority": 155,
-      "relatedPostCount": 25,
+      "relatedPostCount": 31,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DhPPXiDG5Gk",
       "sourcePostId": "17974559288966323",
       "sourcePriority": 155,
-      "relatedPostCount": 20,
+      "relatedPostCount": 26,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -39,7 +39,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhQ6iw3nfIg",
       "sourcePostId": "17905411062387860",
       "sourcePriority": 125,
-      "relatedPostCount": 0,
+      "relatedPostCount": 5,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -50,7 +50,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhrazxjernz.html",
-      "postCount": 1,
+      "postCount": 13,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhRAZXJERnz"
     },
@@ -59,7 +59,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhql9kxezfc.html",
-      "postCount": 25,
+      "postCount": 31,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhQl9KXEZfc"
     },
@@ -68,7 +68,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dhppxidg5gk.html",
-      "postCount": 20,
+      "postCount": 26,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DhPPXiDG5Gk"
     },
@@ -77,9 +77,19 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhq6iw3nfig.html",
-      "postCount": 0,
+      "postCount": 5,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhQ6iw3nfIg"
+    },
+    {
+      "username": "runitlocal",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/runitlocal-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "runitlocal",
+      "discoveredVia": "claudeai"
     },
     {
       "username": "samhasnotes",
@@ -92,13 +102,13 @@
       "discoveredVia": "claudeai"
     },
     {
-      "username": "chascvb",
+      "username": "brenna_jovana",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/chascvb-threads-rendered.html",
-      "postCount": 5,
-      "discoveryAuthor": "chascvb",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/brenna_jovana-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "brenna_jovana",
       "discoveredVia": "claudeai"
     },
     {
@@ -109,16 +119,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/daniel.mortgage.payoff-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "daniel.mortgage.payoff",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "ivankawrightnyc",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/ivankawrightnyc-threads-rendered.html",
-      "postCount": 7,
-      "discoveryAuthor": "ivankawrightnyc",
       "discoveredVia": "claudeai"
     }
   ],
