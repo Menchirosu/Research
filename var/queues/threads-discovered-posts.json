@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:39:29.993Z",
+  "generatedAt": "2026-12-26T02:48:09.661Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "github"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhVzjZ3hDLy",
       "sourcePostId": "18104030948388761",
       "sourcePriority": 125,
-      "relatedPostCount": 4,
+      "relatedPostCount": 36,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,18 +21,38 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhvzjz3hdly.html",
-      "postCount": 4,
+      "postCount": 36,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhVzjZ3hDLy"
     },
     {
-      "username": "arismaridwan",
+      "username": "deniamnet",
       "tab": "threads",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/arismaridwan-threads-rendered.html",
-      "postCount": 6,
-      "discoveryAuthor": "arismaridwan",
+      "cachePath": "/home/runner/work/Research/Research/var/cache/deniamnet-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "deniamnet",
+      "discoveredVia": "github"
+    },
+    {
+      "username": "soundyee",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/soundyee-threads-rendered.html",
+      "postCount": 2,
+      "discoveryAuthor": "soundyee",
+      "discoveredVia": "github"
+    },
+    {
+      "username": "zanghi.riccardo",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/zanghi.riccardo-threads-rendered.html",
+      "postCount": 0,
+      "discoveryAuthor": "zanghi.riccardo",
       "discoveredVia": "github"
     }
   ],
