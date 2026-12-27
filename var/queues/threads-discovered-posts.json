@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:17:17.478Z",
+  "generatedAt": "2026-12-27T02:20:29.016Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "openai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/Dha9m2hI3-L",
       "sourcePostId": "18115160840262803",
       "sourcePriority": 155,
-      "relatedPostCount": 26,
+      "relatedPostCount": 6,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhbQAGznVcv",
       "sourcePostId": "18081301898526313",
       "sourcePriority": 125,
-      "relatedPostCount": 6,
+      "relatedPostCount": 7,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -31,7 +31,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dha9m2hi3-l.html",
-      "postCount": 26,
+      "postCount": 6,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/Dha9m2hI3-L"
     },
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhbqagznvcv.html",
-      "postCount": 6,
+      "postCount": 7,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhbQAGznVcv"
     },
@@ -52,16 +52,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/natan_segatori-threads-rendered.html",
       "postCount": 1,
       "discoveryAuthor": "natan_segatori",
-      "discoveredVia": "openai"
-    },
-    {
-      "username": "fadrick.paiva",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/fadrick.paiva-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "fadrick.paiva",
       "discoveredVia": "openai"
     },
     {
