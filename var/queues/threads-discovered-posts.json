@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:55:04.416Z",
+  "generatedAt": "2026-12-29T02:43:49.632Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhdQdW4kW2S",
       "sourcePostId": "18260305612310256",
       "sourcePriority": 155,
-      "relatedPostCount": 16,
+      "relatedPostCount": 6,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -31,7 +31,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhdqdw4kw2s.html",
-      "postCount": 16,
+      "postCount": 6,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/DhdQdW4kW2S"
     },
@@ -52,16 +52,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/aitesteddaily-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "aitesteddaily",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "411global",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/411global-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "411global",
       "discoveredVia": "claudeai"
     },
     {
