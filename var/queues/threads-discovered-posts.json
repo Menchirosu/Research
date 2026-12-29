@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:43:49.632Z",
+  "generatedAt": "2026-12-29T04:35:23.236Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -52,16 +52,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/aitesteddaily-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "aitesteddaily",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "getdailytooldrop",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/getdailytooldrop-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "getdailytooldrop",
       "discoveredVia": "github"
     }
   ],
