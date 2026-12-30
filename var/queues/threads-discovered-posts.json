@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:40:08.366Z",
+  "generatedAt": "2026-12-30T01:05:00.309Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "openai",
@@ -11,7 +11,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DhhbWOmm6xQ",
       "sourcePostId": "17892415749625850",
       "sourcePriority": 155,
-      "relatedPostCount": 14,
+      "relatedPostCount": 22,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -20,7 +20,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dhi4s0pHSx1",
       "sourcePostId": "18379818214246074",
       "sourcePriority": 125,
-      "relatedPostCount": 6,
+      "relatedPostCount": 8,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -31,7 +31,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dhhbwomm6xq.html",
-      "postCount": 14,
+      "postCount": 22,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DhhbWOmm6xQ"
     },
@@ -40,7 +40,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhi4s0phsx1.html",
-      "postCount": 6,
+      "postCount": 8,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/Dhi4s0pHSx1"
     },
@@ -55,16 +55,6 @@
       "discoveredVia": "openai"
     },
     {
-      "username": "aiarchivehq",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/aiarchivehq-threads-rendered.html",
-      "postCount": 4,
-      "discoveryAuthor": "aiarchivehq",
-      "discoveredVia": "openai"
-    },
-    {
       "username": "jmspdrrt",
       "tab": "threads",
       "status": "ok",
@@ -72,6 +62,16 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/jmspdrrt-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "jmspdrrt",
+      "discoveredVia": "openai"
+    },
+    {
+      "username": "aiarchivehq",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/aiarchivehq-threads-rendered.html",
+      "postCount": 4,
+      "discoveryAuthor": "aiarchivehq",
       "discoveredVia": "openai"
     },
     {
