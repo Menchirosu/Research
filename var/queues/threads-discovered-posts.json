@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:44:09.990Z",
+  "generatedAt": "2026-12-31T00:48:23.542Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -36,10 +36,10 @@
     },
     {
       "author": "github",
-      "sourceUrl": "https://www.threads.com/@github/post/Dhi4s0pHSx1",
-      "sourcePostId": "18379818214246074",
+      "sourceUrl": "https://www.threads.com/@github/post/Dhl3ytIJ5bL",
+      "sourcePostId": "18108610196647019",
       "sourcePriority": 125,
-      "relatedPostCount": 15,
+      "relatedPostCount": 6,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -73,13 +73,13 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DhhbWOmm6xQ"
     },
     {
-      "url": "https://www.threads.com/@github/post/Dhi4s0pHSx1",
+      "url": "https://www.threads.com/@github/post/Dhl3ytIJ5bL",
       "status": "ok",
       "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhi4s0phsx1.html",
-      "postCount": 15,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhl3ytij5bl.html",
+      "postCount": 6,
       "sourceAuthor": "github",
-      "sourceUrl": "https://www.threads.com/@github/post/Dhi4s0pHSx1"
+      "sourceUrl": "https://www.threads.com/@github/post/Dhl3ytIJ5bL"
     },
     {
       "username": "naomi.bit",
