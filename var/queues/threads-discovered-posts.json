@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:06:00.377Z",
+  "generatedAt": "2027-01-01T03:35:53.216Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.threads.com/@openai/post/DhlF5cko993",
       "sourcePostId": "18074324837789904",
       "sourcePriority": 155,
-      "relatedPostCount": 20,
+      "relatedPostCount": 21,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dhnoh2ilaf4",
       "sourcePostId": "18122370535821826",
       "sourcePriority": 125,
-      "relatedPostCount": 4,
+      "relatedPostCount": 7,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -50,7 +50,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-openai-post-dhlf5cko993.html",
-      "postCount": 20,
+      "postCount": 21,
       "sourceAuthor": "openai",
       "sourceUrl": "https://www.threads.com/@openai/post/DhlF5cko993"
     },
@@ -59,9 +59,19 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhnoh2ilaf4.html",
-      "postCount": 4,
+      "postCount": 7,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/Dhnoh2ilaf4"
+    },
+    {
+      "username": "primeplus1news",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/primeplus1news-threads-rendered.html",
+      "postCount": 2,
+      "discoveryAuthor": "primeplus1news",
+      "discoveredVia": "openai"
     },
     {
       "username": "kel.ick.1",
@@ -69,7 +79,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/kel.ick.1-threads-rendered.html",
-      "postCount": 2,
+      "postCount": 5,
       "discoveryAuthor": "kel.ick.1",
       "discoveredVia": "openai"
     },
@@ -81,16 +91,6 @@
       "cachePath": "/home/runner/work/Research/Research/var/cache/sharulr-threads-rendered.html",
       "postCount": 4,
       "discoveryAuthor": "sharulr",
-      "discoveredVia": "openai"
-    },
-    {
-      "username": "primeplus1news",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/primeplus1news-threads-rendered.html",
-      "postCount": 2,
-      "discoveryAuthor": "primeplus1news",
       "discoveredVia": "openai"
     },
     {
