@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:35:04.407Z",
+  "generatedAt": "2027-01-01T01:06:00.377Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "claudeai",
@@ -12,7 +12,7 @@
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dhk7IyvALRi",
       "sourcePostId": "18011531280008489",
       "sourcePriority": 155,
-      "relatedPostCount": 18,
+      "relatedPostCount": 6,
       "queuedCount": 0,
       "rootResolved": true
     },
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/Dhnoh2ilaf4",
       "sourcePostId": "18122370535821826",
       "sourcePriority": 125,
-      "relatedPostCount": 7,
+      "relatedPostCount": 4,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -41,7 +41,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-claudeai-post-dhk7iyvalri.html",
-      "postCount": 18,
+      "postCount": 6,
       "sourceAuthor": "claudeai",
       "sourceUrl": "https://www.threads.com/@claudeai/post/Dhk7IyvALRi"
     },
@@ -59,29 +59,9 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhnoh2ilaf4.html",
-      "postCount": 7,
+      "postCount": 4,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/Dhnoh2ilaf4"
-    },
-    {
-      "username": "okidathenwhat",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/okidathenwhat-threads-rendered.html",
-      "postCount": 6,
-      "discoveryAuthor": "okidathenwhat",
-      "discoveredVia": "claudeai"
-    },
-    {
-      "username": "biki.ai.news",
-      "tab": "threads",
-      "status": "ok",
-      "error": null,
-      "cachePath": "/home/runner/work/Research/Research/var/cache/biki.ai.news-threads-rendered.html",
-      "postCount": 8,
-      "discoveryAuthor": "biki.ai.news",
-      "discoveredVia": "claudeai"
     },
     {
       "username": "kel.ick.1",
@@ -102,6 +82,26 @@
       "postCount": 4,
       "discoveryAuthor": "sharulr",
       "discoveredVia": "openai"
+    },
+    {
+      "username": "primeplus1news",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/primeplus1news-threads-rendered.html",
+      "postCount": 2,
+      "discoveryAuthor": "primeplus1news",
+      "discoveredVia": "openai"
+    },
+    {
+      "username": "ykt_marketing",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/ykt_marketing-threads-rendered.html",
+      "postCount": 7,
+      "discoveryAuthor": "ykt_marketing",
+      "discoveredVia": "github"
     }
   ],
   "posts": []
