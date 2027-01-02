@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:38:50.526Z",
+  "generatedAt": "2027-01-02T01:02:17.751Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "github"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhqbCNnlSxC",
       "sourcePostId": "17907992943375551",
       "sourcePriority": 125,
-      "relatedPostCount": 6,
+      "relatedPostCount": 16,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,7 +21,7 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhqbcnnlsxc.html",
-      "postCount": 6,
+      "postCount": 16,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhqbCNnlSxC"
     },
