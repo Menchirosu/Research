@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:02:17.751Z",
+  "generatedAt": "2027-01-02T03:10:43.963Z",
   "mode": "threads-discovered-queue",
   "sourceAccounts": [
     "github"
@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.threads.com/@github/post/DhqbCNnlSxC",
       "sourcePostId": "17907992943375551",
       "sourcePriority": 125,
-      "relatedPostCount": 16,
+      "relatedPostCount": 22,
       "queuedCount": 0,
       "rootResolved": true
     }
@@ -21,9 +21,19 @@
       "status": "ok",
       "error": null,
       "cachePath": "/home/runner/work/Research/Research/var/cache/threads-post-https-www.threads.com-github-post-dhqbcnnlsxc.html",
-      "postCount": 16,
+      "postCount": 22,
       "sourceAuthor": "github",
       "sourceUrl": "https://www.threads.com/@github/post/DhqbCNnlSxC"
+    },
+    {
+      "username": "yanehoroshi",
+      "tab": "threads",
+      "status": "ok",
+      "error": null,
+      "cachePath": "/home/runner/work/Research/Research/var/cache/yanehoroshi-threads-rendered.html",
+      "postCount": 5,
+      "discoveryAuthor": "yanehoroshi",
+      "discoveredVia": "github"
     },
     {
       "username": "his_assumptions",
